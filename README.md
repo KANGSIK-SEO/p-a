@@ -56,3 +56,5 @@ python app.py
 ## License
 
 Apache License 2.0
+
+AI Git agent PR demo
